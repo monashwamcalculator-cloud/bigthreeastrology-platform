@@ -76,7 +76,7 @@ export const MASTER_TOOLS_LIST: ToolDefinition[] = [
     categoryName: "Birth Chart & Planets",
     icon: "zodiac",
     shortDesc: "Discover physical aura, first impressions & Lagna lord.",
-    metaTitle: "Rising Sign (Ascendant) Reader | Physical Aura & Style",
+    metaTitle: "Rising Sign Calculator (Ascendant) | Physical Aura & Style",
     metaDesc: "Discover your Ascendant Lagna sign, physical aura, style preferences, and first impression signature. Free — no sign-up, no download needed.",
     badge: " Ascendant",
     educationalTitle: "The Mask You Wear to the World",

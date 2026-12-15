@@ -101,7 +101,7 @@ export const TOOL_UPDATED_AT: Record<string, string> = {
   // Phase B enrichment batches 10-11 (2 Nov 2026)
   "wealth-astrology": "2026-11-02",
   "hora-timing": "2026-11-02",
-  "rising-sign": "2026-11-02",
+  "rising-sign": "2026-12-15",
   "mars-sign": "2026-11-02",
   "saturn-return": "2026-11-16",
   "big-three": "2026-11-16",
