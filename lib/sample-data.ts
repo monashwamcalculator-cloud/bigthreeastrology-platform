@@ -200,7 +200,7 @@ See your own spouse indicators in minutes with the [Spouse Predictor](/tools/spo
     metaDescription: "Complete guide to Vedic Kundali Milan and 36 Gunas matchmaking. Learn about Nadi Koota, Bhakoot, Yoni, and how to analyze marriage compatibility.",
     image: "/blog/kundali-milan-guide.jpg",
     createdAt: new Date("2026-08-03"),
-    updatedAt: new Date("2026-10-29"),
+    updatedAt: new Date("2026-12-15"),
     content: `> **Executive Overview**: Kundali Milan compares two Moon charts through Ashtakoota, an eight-part system worth 36 gunas.
 > It checks temperament, attraction, friendship, family harmony and Nadi, the single heaviest factor.
 > A score of 18 or more is traditionally acceptable, and you can calculate yours with the [Kundali Milan Calculator](/tools/kundali-milan).
@@ -234,7 +234,7 @@ Gana carries 6 points because temperament is lived every day. A gentle Deva temp
 
 ## How to read the total score without oversimplifying it
 
-Tradition treats 18 out of 36 as the minimum acceptable line. Above 18, a match is generally considered workable; the mid-20s are comfortable; scores above 30 are usually read as very harmonious. Below 18, classical advice becomes cautious, especially if the loss comes from major factors such as Nadi or Bhakoot rather than from smaller kootas.
+Tradition treats 18 out of 36 as the minimum acceptable line: 18–24 is read as a good match, 25–32 as very good, and 33–36 as excellent. Below 18, classical advice becomes cautious, especially if the loss comes from major factors such as Nadi or Bhakoot rather than from smaller kootas.
 
 Still, a total should never bully judgement. A score of 17 with strong individual marriage houses, supportive dashas and mature people may be less worrying than a score of 26 built on high minor points but a zero in Nadi and difficult 7th-house patterns. Kundali Milan is a screening system, not the whole marriage chart. It does not replace reading the 7th house, the 7th lord, Venus, Jupiter and the Navamsha D9 chart in each person's Kundali.
 
@@ -265,7 +265,7 @@ Most importantly, let the result inform questions rather than fear. A strong Mil
 ## Frequently Asked Questions
 
 ### What is a good Kundali Milan score out of 36?
-Traditionally, 18 or more is considered acceptable. Scores in the mid-20s are generally comfortable, and scores above 30 are read as highly harmonious, but the koota breakdown still matters.
+Traditionally, 18–24 is considered a good match, 25–32 very good, and 33–36 excellent — but the koota breakdown still matters more than the band.
 
 ### Which koota is most important in Ashtakoota?
 Nadi carries the most points, 8 out of 36, so it has the largest single effect. Bhakoot with 7 and Gana with 6 are also major. Graha Maitri is especially important for everyday friendship and communication.
@@ -2555,7 +2555,7 @@ Use the [Lilith Calculator](/tools/black-moon-lilith) with your birth date. Your
     metaDescription: "Nakshatra meaning explained: the 27 Vedic birth stars, how your Moon nakshatra and pada shape personality, dasha timing and Kundali Milan matching.",
     image: "/blog/nakshatra-sign-guide.jpg",
     createdAt: new Date("2026-11-03"),
-    updatedAt: new Date("2026-11-03"),
+    updatedAt: new Date("2026-12-15"),
     content: `> **Executive Overview**: Your nakshatra is the lunar mansion the Moon occupied at your birth — a 13-degree-20-minute slice of the sky that Vedic astrology treats as the most personal layer of your chart. It shapes instinctive temperament, sets your Vimshottari dasha sequence, and drives key parts of Kundali Milan matching. Find yours with the [Nakshatra Finder](/tools/nakshatra), then read what it means below.
 
 Most people know their Sun sign. Fewer know their Moon sign. Almost nobody outside Vedic astrology knows their nakshatra — yet in the Indian tradition it is the oldest and most intimate layer of the chart, older in practice than the twelve-sign zodiac itself. If your Sun sign is the public face and your Moon sign is the private emotional weather, your nakshatra is the specific star-field the Moon was travelling through when you were born, and it colours both.
@@ -2632,7 +2632,7 @@ Your nakshatra is not just a personality label. It does three pieces of real wor
 
 First, it sets your dasha sequence, as the worked example above shows. Your birth nakshatra's ruler opens your life's timing chapters, and the remaining balance of that first period shapes every date that follows. The companion guide to [Vimshottari Dasha periods](/blog/vimshottari-dasha-explained-planetary-periods) explains the full 120-year cycle in detail.
 
-Second, it drives Kundali Milan matching. Three of the eight Ashtakoota factors come straight from the Moon's nakshatra: gana (temperament class), nadi (constitution) and yoni (animal symbol and instinctive compatibility). A match can score well on sign-based factors and still stumble on nadi, which is why the [Kundali Milan Calculator](/tools/kundali-milan) and the [Kundali Milan 36 guna guide](/blog/vedic-kundali-milan-36-guna-guide) both treat the nakshatra as foundational rather than decorative — and why the [Manglik Dosha guide](/blog/manglik-dosha-meaning-checks-cancellations) is often read in the same sitting, since Mars placement is the other matching question families ask first.
+Second, it drives Kundali Milan matching. Four of the eight Ashtakoota factors are computed from the Moon's nakshatra: tara (wellbeing and longevity), gana (temperament class), nadi (constitution) and yoni (animal symbol and instinctive compatibility); the rest are Moon-sign based. A match can score well on sign-based factors and still stumble on nadi, which is why the [Kundali Milan Calculator](/tools/kundali-milan) and the [Kundali Milan 36 guna guide](/blog/vedic-kundali-milan-36-guna-guide) both treat the nakshatra as foundational rather than decorative — and why the [Manglik Dosha guide](/blog/manglik-dosha-meaning-checks-cancellations) is often read in the same sitting, since Mars placement is the other matching question families ask first.
 
 Third, it traditionally guides naming. Each pada is linked to starting syllables for a child's name — Ashwini padas give Chu, Che, Cho and La; Bharani gives Li, Lu, Le and Lo; Krittika gives A, I, U and E; Rohini gives O, Va, Vi and Vu. Many families still pick a name from the birth pada even when the everyday name is something else entirely.
 
@@ -2881,13 +2881,13 @@ Usually because they used different versions of the check: different counted hou
     id: "blog-29",
     title: "Kundali Milan Score Explained: What Your Guna Total Means",
     slug: "kundali-milan-score-explained-guna-ranges",
-    metaDescription: "What does your Kundali Milan score really mean? Read 18, 24 and 30+ guna totals properly — the koota breakdown behind the number, with worked examples.",
+    metaDescription: "What does your Kundali Milan score mean? Read the 18–24, 25–32 and 33–36 guna bands properly — the koota breakdown behind the number, with worked examples.",
     image: "/blog/kundali-milan-score-guide.jpg",
     category: "Vedic Jyotish & Timing",
     toolSlug: "kundali-milan",
     createdAt: new Date("2026-11-04"),
-    updatedAt: new Date("2026-11-04"),
-    content: `> **Executive Overview**: A Kundali Milan score is a total out of 36 gunas across eight kootas. Tradition treats 18 as the minimum acceptable line, the mid-20s as comfortable, and 30+ as very harmonious — but the breakdown matters more than the total. Check your own eight-koota breakdown with the [Kundali Milan Calculator](/tools/kundali-milan) before judging any score.
+    updatedAt: new Date("2026-12-15"),
+    content: `> **Executive Overview**: A Kundali Milan score is a total out of 36 gunas across eight kootas. Tradition treats 18 as the minimum acceptable line: 18–24 is a good match, 25–32 very good, and 33–36 excellent — but the breakdown matters more than the total. Check your own eight-koota breakdown with the [Kundali Milan Calculator](/tools/kundali-milan) before judging any score.
 >
 > Most couples remember one number from their Kundali Milan: the total out of 36. Families celebrate a 29, worry over a 17, and sometimes treat the number as a verdict on the marriage itself. That is understandable, but it is also the most common misreading in Vedic matching. The total is a summary, and summaries hide exactly the information you need — where the points came from, which factors scored zero, and whether the loss sits in a small koota or in one of the heavyweights that carry the match.
 >
@@ -2903,10 +2903,9 @@ The traditional reading bands below are a practitioner's shorthand, not a rule w
 
 | Score range | Traditional reading | What to check first |
 | --- | --- | --- |
-| 32–36 | Exceptionally harmonious | Whether the charts agree beyond Milan — 7th house, dasha, Navamsha |
-| 26–31 | Strong, comfortable match | Any single zero hiding inside the total |
-| 21–25 | Comfortable, workable match | Which kootas are weak, and whether they are daily-life factors |
-| 18–20 | Acceptable, but fragile | Every zero — the match passes, but with thin margins |
+| 33–36 | Excellent match | Whether the charts agree beyond Milan — 7th house, dasha, Navamsha |
+| 25–32 | Very good match | Any single zero hiding inside the total |
+| 18–24 | Good, workable match | Which kootas are weak, and whether they are daily-life factors |
 | Below 18 | Traditionally cautious | Whether the loss is in major kootas, and what the wider chart says |
 
 The 18-point line is the one threshold with broad classical support: below it, a match is traditionally considered to need careful review rather than automatic approval. Above it, the match is workable in Milan terms. But "workable" is a floor, not a promise, and "below 18" is a warning flag, not a sentence — both readings need the breakdown before they mean anything.
@@ -2927,17 +2926,17 @@ The lesson of all three examples is one sentence: never read a Milan total witho
 
 **Below 18: cautious, not condemned.** Classical advice becomes careful here, especially when the loss comes from Gana, Bhakoot or Nadi rather than from the small kootas. But caution is not rejection. Practitioners then look wider: the 7th house and its lord in each chart, Venus and Jupiter, the Navamsha D9 chart, and the dasha periods running at the time of marriage. A below-18 Milan with strong individual marriage indicators and supportive timing is read very differently from a below-18 Milan where the wider chart agrees with the warning. What below 18 should never do is end the conversation by itself — or be overridden by a remedy seller promising to "fix" the score for a fee. Birth charts cannot be edited, and no ritual changes a koota total.
 
-**18–20: acceptable, with thin margins.** This is the most misread band. Families hear "pass" and stop asking questions, but a score of 18 or 19 has almost no slack: one koota that was generously scored, one birth-time correction, and the total can slip below the line. Read every zero in this band as a homework assignment. If Bhakoot is zero, family and finance planning need conscious attention. If Gana is zero, temperament differences need respect and explicit discussion. If Nadi is zero, the exception rules need checking by someone who will name which school's rules they are using. The match is workable; it is not effortless.
+**18–24: a good match, with margins that matter.** This is the most misread band. Families hear "pass" and stop asking questions, but a score at the lower end — 18 or 19 — has almost no slack: one koota that was generously scored, one birth-time correction, and the total can slip below the line. Read every zero in this band as a homework assignment. If Bhakoot is zero, family and finance planning need conscious attention. If Gana is zero, temperament differences need respect and explicit discussion. If Nadi is zero, the exception rules need checking by someone who will name which school's rules they are using. The match is workable; it is not effortless.
 
-**21–25: the comfortable middle.** Most healthy matches land here, and this band is where Milan does its best work — not as a verdict, but as a map of where harmony is natural and where it will take effort. A 23 built on strong Graha Maitri and Gana, with a weak Yoni, points to a friendship-first marriage where physical affection needs honest conversation. A 23 built the other way round points to the opposite homework. The total says "fine"; the breakdown says "fine, and here is what to work on."
+**The comfortable middle of the good band.** Most healthy matches land in the low-to-mid 20s, and this is where Milan does its best work — not as a verdict, but as a map of where harmony is natural and where it will take effort. A 23 built on strong Graha Maitri and Gana, with a weak Yoni, points to a friendship-first marriage where physical affection needs honest conversation. A 23 built the other way round points to the opposite homework. The total says "fine"; the breakdown says "fine, and here is what to work on."
 
-**26–31: strong, but check for hidden zeros.** A high total can hide a single zero, as Couple B showed. At this level the question is rarely "is this match good enough?" and almost always "is there one factor we are missing?" Check Nadi and Bhakoot first, then confirm the wider chart: a strong Milan cannot compensate for a badly afflicted 7th house in either chart, and it cannot create kindness, fidelity or effort where the people themselves do not supply them.
+**25–32: very good, but check for hidden zeros.** A high total can hide a single zero, as Couple B showed. At this level the question is rarely "is this match good enough?" and almost always "is there one factor we are missing?" Check Nadi and Bhakoot first, then confirm the wider chart: a strong Milan cannot compensate for a badly afflicted 7th house in either chart, and it cannot create kindness, fidelity or effort where the people themselves do not supply them.
 
-**32–36: exceptional on paper.** Scores this high are uncommon, because they require near-full marks across factors that pull in different directions. Treat them as genuinely encouraging — and still verify the birth details. A 34 computed from an approximate birth time or a name-based Moon sign is worth less than a 24 computed from exact details, which brings us to the most important caveat of all.
+**33–36: excellent on paper.** Scores this high are uncommon, because they require near-full marks across factors that pull in different directions. Treat them as genuinely encouraging — and still verify the birth details. A 34 computed from an approximate birth time or a name-based Moon sign is worth less than a 24 computed from exact details, which brings us to the most important caveat of all.
 
 ## The caveat that outranks every band
 
-Every reading above assumes the Moon signs and nakshatras are right. Milan is Moon-based: three of its eight factors come straight from the Moon's nakshatra, and the rest come from the Moon sign. If the birth time is wrong by enough to shift the Moon across a nakshatra boundary, the whole breakdown changes — not by a point or two, but potentially by 15 points if Gana and Nadi flip with it. Our guide to [Kundali Milan mistakes](/blog/kundali-milan-mistakes-name-matching-birth-time) works through exactly how that happens, including a worked boundary example. The practical rule is simple: before you argue about a score, confirm the birth date, time and place it was computed from. A disputed score with unverified details is not a result; it is a draft.
+Every reading above assumes the Moon signs and nakshatras are right. Milan is Moon-based: four of its eight factors — Tara, Yoni, Gana and Nadi — are computed from the Moon's nakshatra, and the rest from the Moon sign. If the birth time is wrong by enough to shift the Moon across a nakshatra boundary, the whole breakdown changes — not by a point or two, but potentially by 15 points if Gana and Nadi flip with it. Our guide to [Kundali Milan mistakes](/blog/kundali-milan-mistakes-name-matching-birth-time) works through exactly how that happens, including a worked boundary example. The practical rule is simple: before you argue about a score, confirm the birth date, time and place it was computed from. A disputed score with unverified details is not a result; it is a draft.
 
 ## What a score cannot tell you
 
@@ -2953,7 +2952,7 @@ Used with those limits in mind, the score becomes what it was meant to be: a str
 Traditionally, yes — 18 is the accepted minimum line. But a bare 18 with zeros in major kootas is a thinner pass than an 18 built evenly, so the breakdown and the wider chart should both be checked before treating it as a green light.
 
 **What is the best Kundali Milan score?**
-Scores of 26 and above are generally read as strong, and 30+ as very harmonious. There is no "perfect" score in practice: even a 36 would still leave the 7th house, dasha timing and the couple's own character to be judged separately.
+Traditionally, 18–24 is a good match, 25–32 very good, and 33–36 excellent. There is no "perfect" score in practice: even a 36 would still leave the 7th house, dasha timing and the couple's own character to be judged separately.
 
 **Can a low score be improved by remedies?**
 No ritual, gemstone or donation changes a koota total, because the total comes from birth positions that cannot be edited. Traditional remedies are framed as devotional or psychological support, not as score corrections — anyone selling a score improvement deserves scepticism.
@@ -3054,7 +3053,7 @@ Check your own koota breakdown, including any Nadi or Bhakoot zero, with the [Ku
     category: "Vedic Jyotish & Timing",
     toolSlug: "kundali-milan",
     createdAt: new Date("2026-11-04"),
-    updatedAt: new Date("2026-11-04"),
+    updatedAt: new Date("2026-12-15"),
     content: `> **Executive Overview**: The two most damaging Kundali Milan mistakes are matching by name instead of by Moon chart, and trusting a score computed from an unverified birth time. The Moon moves about 13 degrees a day, so near a nakshatra boundary even 36 minutes of error can flip a koota. Before you argue about any score, confirm the birth details it came from — and run the check properly with the [Kundali Milan Calculator](/tools/kundali-milan).
 >
 > Most Kundali Milan failures are not failures of the system. They are failures of input: the wrong chart, the wrong time, the wrong sign, or the wrong expectation brought to a correct result. A family can reject a good match, approve a fragile one, or spend months anxious over a dosha that does not exist — all without Ashtakoota itself making a single error. This guide collects the mistakes that actually cause those outcomes, in the order of damage they do, with a worked example for the one mistake — birth-time error — whose arithmetic can be checked exactly. It completes the cluster alongside our guides to reading the [Kundali Milan score](/blog/kundali-milan-score-explained-guna-ranges) and to [Milan doshas and their exceptions](/blog/kundali-milan-doshas-exceptions-cancellations).
@@ -3065,7 +3064,7 @@ Check your own koota breakdown, including any Nadi or Bhakoot zero, with the [Ku
 
 Name-based matching is the single most common Milan mistake, and the most quietly damaging, because it looks like astrology and feels traditional. The method takes each person's first name, derives a "rashi" from the name's starting syllable, and compares those two signs. It is quick, it needs no birth time, and it is not Kundali Milan.
 
-The problem is that Ashtakoota is Moon-based. Three of its eight factors — Tara, Yoni and Gana — come from the Moon's nakshatra, and the rest come from the Moon sign. A name-derived sign is a different object: it reflects naming custom, family tradition and sometimes a name chosen years after birth, not the Moon's position at birth. The two can agree, and often do by chance, but agreement by chance is not a check. A name match that scores well tells you nothing reliable about the Moon charts, and a name match that scores badly can frighten a family over a mismatch that does not exist in the real charts.
+The problem is that Ashtakoota is Moon-based. Four of its eight factors — Tara, Yoni, Gana and Nadi — are computed from the Moon's nakshatra, and the rest from the Moon sign. A name-derived sign is a different object: it reflects naming custom, family tradition and sometimes a name chosen years after birth, not the Moon's position at birth. The two can agree, and often do by chance, but agreement by chance is not a check. A name match that scores well tells you nothing reliable about the Moon charts, and a name match that scores badly can frighten a family over a mismatch that does not exist in the real charts.
 
 There is a legitimate place for name syllables in Vedic tradition — the naming syllables linked to each nakshatra pada, explained in our [Nakshatra guide](/blog/nakshatra-meaning-birth-star-vedic-guide) — but naming is downstream of the chart, not a substitute for it. If a match has only ever been checked by name, it has not been checked. Get both birth dates, times and places, and run the Moon-based calculation on the [Kundali Milan Calculator](/tools/kundali-milan). If the name result and the Moon result disagree, trust the Moon result and treat the name result as folklore — interesting, but not evidence.
 

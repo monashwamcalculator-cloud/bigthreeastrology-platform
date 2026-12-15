@@ -181,7 +181,7 @@ export const TOOL_GUIDES: Record<string, ToolGuide> = {
       "Check the per-koota breakdown — a low score in one koota (especially Nadi or Bhakoot) matters more than the total alone suggests.",
     ],
     resultMeaning: [
-      "Scores of 28–36 indicate an outstanding traditional match, 18–27 a good and workable match, and below 18 a pairing where classical texts suggest remedies or a deeper chart review before proceeding. A same-Nadi result (Nadi Dosha) is the single most-checked item; classical cancellations apply when the couple's nakshatras differ or fall in specific quarters.",
+      "Scores of 33–36 indicate an excellent traditional match, 25–32 a very good match, and 18–24 a good and workable match; below 18, classical texts suggest remedies or a deeper chart review before proceeding. A same-Nadi result (Nadi Dosha) is the single most-checked item; classical cancellations apply when the couple's nakshatras differ or fall in specific quarters.",
       "Remember that guna milan measures traditional symbolic compatibility between Moon charts. Real relationships also depend on communication, values and timing — use the score as guidance, not as a decision-maker.",
     ],
     faqs: [
@@ -208,7 +208,7 @@ export const TOOL_GUIDES: Record<string, ToolGuide> = {
       {
         question: "What details are needed for an accurate Kundali match?",
         answer:
-          "Both partners' birth dates, exact birth times and birthplaces. The Moon's nakshatra — on which seven of the eight kootas depend — is derived from the exact birth moment, so an incorrect time can change the nakshatra and the score.",
+          "Both partners' birth dates, exact birth times and birthplaces. The Moon's nakshatra — from which four of the eight kootas are computed (Tara, Yoni, Gana and Nadi; the rest are Moon-sign based) — is derived from the exact birth moment, so an incorrect time can change the nakshatra and the score.",
       },
       {
         question: "Does this calculator check Mangal Dosha (Manglik status)?",

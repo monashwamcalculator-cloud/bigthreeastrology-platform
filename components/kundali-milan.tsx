@@ -206,8 +206,11 @@ function calculateKundaliMatch(boy: BirthMoon, girl: BirthMoon) {
   let verdict = "";
   let verdictColor = "";
 
-  if (totalGuna >= 28) {
-    verdict = "Outstanding & Highly Auspicious Match! (Uttam)";
+  if (totalGuna >= 33) {
+    verdict = "Excellent Match! (Uttam)";
+    verdictColor = "text-[#075433] border-emerald-400/40 bg-[#DFF5EC]";
+  } else if (totalGuna >= 25) {
+    verdict = "Very Good Match! (Uttam-Madhyam)";
     verdictColor = "text-[#075433] border-emerald-400/40 bg-[#DFF5EC]";
   } else if (totalGuna >= 18) {
     verdict = "Good & Compatible Match! (Madhyam)";
