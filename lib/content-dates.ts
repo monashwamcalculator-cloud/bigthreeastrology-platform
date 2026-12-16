@@ -103,7 +103,7 @@ export const TOOL_UPDATED_AT: Record<string, string> = {
   "hora-timing": "2026-11-02",
   "rising-sign": "2026-12-15",
   "mars-sign": "2026-11-02",
-  "saturn-return": "2026-11-16",
+  "saturn-return": "2026-12-16",
   "big-three": "2026-11-16",
   "venus-sign": "2026-11-16",
   "kaal-sarp-dosha": "2026-11-02",

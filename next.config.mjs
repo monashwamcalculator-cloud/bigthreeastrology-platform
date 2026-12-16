@@ -70,6 +70,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/tools/life-path',
+        destination: '/tools/life-path-number',
+        permanent: true,
+      },
+      {
         source: '/tools/big-three-calculator',
         destination: '/tools/big-three',
         permanent: true,
