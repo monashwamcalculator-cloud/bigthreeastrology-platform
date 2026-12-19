@@ -811,7 +811,7 @@ export const MASTER_TOOLS_LIST: ToolDefinition[] = [
     categoryName: "Numerology & Name Math",
     icon: "numerology",
     shortDesc: "Decode 111, 222, 444, 777 manifestation codes.",
-    metaTitle: "Angel Number Decoder & Cosmic Frequency Guide",
+    metaTitle: "Angel Number Calculator & Decoder | 111, 222, 333 Meanings",
     metaDesc: "Decode 111, 222, 333, 444, 555, 777, 888 angel numbers and what each sequence is said to mean. Free and instant, with the method explained — no sign-up.",
     badge: " 111 444 777",
     educationalTitle: "Cosmic Synchronicities & Number Codes",
